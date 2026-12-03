@@ -14,6 +14,7 @@ class Product {
     @Id
     @Column(updatable = false)
     open val id: Int? = null
+    open var name: String? = null
     open var description: String? = null
     open var price: String? = null
     open var stock: Int? = null
